@@ -3,6 +3,7 @@
 
 int main() {
   printf("Fork demo\n");
+  printf("DIFF\n");
   fork();
   printf("Hi! Everyone\n");
   int pid = getpid();
